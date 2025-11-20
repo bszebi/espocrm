@@ -1,0 +1,11 @@
+{
+    "detailActionList": [
+        {
+            "name": "findContacts",
+            "label": "Find Contacts",
+            "handler": "autocrm:handlers/lead/detail-actions",
+            "actionFunction": "findContacts"
+        }
+    ]
+}
+

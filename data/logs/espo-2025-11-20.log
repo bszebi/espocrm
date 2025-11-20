@@ -1,0 +1,7 @@
+[2025-11-20 20:07:41] WARNING: E_WARNING: rename(data\tmp\tmp99E2.tmp,data/cache/application/autoload.php): A hozzáférés megtagadva (code: 5)
+[2025-11-20 20:09:44] WARNING: E_WARNING: rename(data\tmp\tmp7A73.tmp,data/cache/application/autoload.php): A hozzáférés megtagadva (code: 5)
+[2025-11-20 20:11:35] ERROR: (0) Uncaught Exception RuntimeException: "Could not load 'metadataPathProvider' service." at C:\xampp\htdocs\espocrm\application\Espo\Core\Container.php line 353 :: C:\xampp\htdocs\espocrm\application\Espo\Core\Container.php(353)
+[2025-11-20 20:14:32] WARNING: E_WARNING: rename(data\tmp\tmpE1EE.tmp,data/cache/application/objMetadata.php): A hozzáférés megtagadva (code: 5)
+[2025-11-20 20:30:42] WARNING: E_WARNING: rename(data\tmp\tmpAEDA.tmp,data/cache/application/routes.php): A hozzáférés megtagadva (code: 5)
+[2025-11-20 20:34:16] WARNING: E_WARNING: rename(data\tmp\tmpF2FC.tmp,data/cache/application/objMetadata.php): A hozzáférés megtagadva (code: 5)
+[2025-11-20 20:41:59] WARNING: E_WARNING: rename(data\tmp\tmp35C.tmp,data/cache/application/classmapRepositories.php): A hozzáférés megtagadva (code: 5)
